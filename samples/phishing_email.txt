@@ -1,0 +1,24 @@
+From: "IT Support" <support[at]micros0ft-help[.]com>
+To: victim@example.org
+Subject: URGENT: Your password expires today
+Received: from mail.micros0ft-help.com (203.0.113.45) by mx.example.org
+X-Originating-IP: 198.51.100.23
+
+Dear user,
+
+Your mailbox password will expire in 24 hours. To keep your account,
+verify your credentials here:
+
+    hxxps://login-micros0ft-help[.]com/verify?id=88213
+
+If the link does not work, download the attached tool "PasswordUpdate.exe"
+and run it.
+
+Attachment: PasswordUpdate.exe
+  MD5:    44d88612fea8a8f36de82e1278abb02f
+  SHA256: 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+
+Internal relay seen in logs: 192.168.1.20
+
+--
+IT Support Team
